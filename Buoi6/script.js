@@ -223,3 +223,29 @@ if(count > 1)
 else
     console.log(`Mảng trên không có phần tử nguyên chẵn nào ${-1}`);
 
+// Level 2: Bài 4
+arr = [1,2,3,3,6,3,3,3,3,4,5,6];
+for(let i = 0; i < arr.length; i++){
+    if(arr[i] % 2 == 0 && arr[i] != 0)
+        arr[i]++;
+    temp = 0;
+    temp1 = 0;
+    for(let j = 2; j < arr[i]; j++){
+        if(arr[i] % j)
+            temp++;
+        if(temp >= 2)
+            for(let k = 2; k < arr[i]; k++)
+                for(let l = 2; l < k; l++){
+                    if(l % k != 0)
+                        temp1++;
+                    if(temp1 < 2){
+                        temp1 = l;
+                        break;
+                    }
+                    if(temp1 >= 2){
+                        arr[i]++;
+                    }
+                }
+            arr[i] = temp1;
+        }
+}

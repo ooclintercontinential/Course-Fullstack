@@ -1,0 +1,12 @@
+.body {
+    background-color: yellow;
+    width: 400px;
+    margin: 0 auto;
+    padding: 10px;
+}
+
+.body ul li {
+    display: flex;
+    justify-content: space-between;
+    font-size: 20px;
+}
